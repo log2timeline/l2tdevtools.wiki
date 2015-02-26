@@ -91,6 +91,24 @@ The git build target can be used to build the source from git repositories.
 
 **Note that this feature is still work in progress.**
 
+## Build target: msi
+The msi build target can be used to build 32-bit and 64-bit Windows binaries. For this the build script uses Visual Studio and MSBuild.exe, which is part of .Net.
+
+To run:
+```
+set PYTHONPATH=.
+C:\Python27\python.exe scripts/build.py msi
+```
+
+The script looks for MSBuild.exe in:
+```
+C:\Windows\Microsoft.Net\Framework\
+```
+
+A MSI is created of the python bindings.
+
+The resulting MSI file can be found in the current working directory.
+
 ## Build target: pkg
 The pkg build target can be used to build Mac OS X package files. For this the build script uses "pkgbuild".
 
@@ -112,21 +130,3 @@ PYTHONPATH=. python scripts/build.py rpm
 ```
 
 The resulting packages can be found in the current working directory.
-
-## Build target: msi
-The msi build target can be used to build 32-bit and 64-bit Windows binaries. For this the build script uses Visual Studio and MSBuild.exe, which is part of .Net.
-
-To run:
-```
-set PYTHONPATH=.
-C:\Python27\python.exe scripts/build.py msi
-```
-
-The script looks for MSBuild.exe in:
-```
-C:\Windows\Microsoft.Net\Framework\
-```
-
-A MSI is created of the python bindings.
-
-The resulting MSI file can be found in the current working directory.
