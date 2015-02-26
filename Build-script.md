@@ -18,7 +18,7 @@ The download build target can be used to download the latest versions and remove
 
 To run:
 ```
-python scrips/build.py download
+PYTHONPATH=. python scrips/build.py download
 ```
 
 The resulting packages can be found in the current working directory.
@@ -36,7 +36,7 @@ sudo apt-get install build-essential autoconf automake autopoint libtool gettext
 
 To run:
 ```
-python scrips/build.py dpkg
+PYTHONPATH=. python scrips/build.py dpkg
 ```
 
 To customize your dpkg build the following scripts can be used:
@@ -52,7 +52,7 @@ The dpkg-source build target can be used to build source deb files. For this the
 
 To run:
 ```
-python scrips/build.py dpkg-source
+PYTHONPATH=. python scrips/build.py dpkg-source
 ```
 
 The dpkg-source build targed is similar to the dpkg build target and therefore the `prep-dpkg.sh` and `post-dpkg.sh` scripts can be used to prepare the dpkg packaging files and upload it to a PPA e.g.
@@ -84,6 +84,8 @@ dput ppa:gift/testing ../${PROJECT}_${VERSION}-1${VERSION_SUFFIX}~${DISTRIBUTION
 
 **Note that the source package needs to be signed and therefore a GPG key needs to be set for "${NAME} <${EMAIL}>".**
 
+The dpkg-source option will build source dpkg packages for multiple distributions by default: trusty, precise. At the moment this is hard coded in the build script.
+
 ## Build target: git
 The git build target can be used to build the source from git repositories.
 
@@ -94,7 +96,7 @@ The pkg build target can be used to build Mac OS X package files. For this the b
 
 To run:
 ```
-python scrips/build.py pkg
+PYTHONPATH=. python scrips/build.py pkg
 ```
 
 The resulting packages can be found in the current working directory.
@@ -106,7 +108,7 @@ Make sure that build dependencies are installed on your build system at the mome
 
 To run:
 ```
-python scrips/build.py rpm
+PYTHONPATH=. python scrips/build.py rpm
 ```
 
 The resulting packages can be found in the current working directory.
