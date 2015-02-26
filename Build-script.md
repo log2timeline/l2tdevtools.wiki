@@ -113,73 +113,20 @@ PYTHONPATH=. python scripts/build.py rpm
 
 The resulting packages can be found in the current working directory.
 
-## Build target: vs2008
-The vs2008 build target can be used to build 32-bit Windows XP (WINVER 0x0501) compatible binaries. For this the build script uses Visual Studio 2008 and MSBuild.exe, which is part of .Net 3.5.
+## Build target: msi
+The msi build target can be used to build 32-bit and 64-bit Windows binaries. For this the build script uses Visual Studio and MSBuild.exe, which is part of .Net.
 
 To run:
 ```
-C:\Python27\python.exe scripts\build.py vs2008
+set PYTHONPATH=.
+C:\Python27\python.exe scripts/build.py msi
 ```
 
-The script looks for MSBuild in:
+The script looks for MSBuild.exe in:
 ```
-C:\Windows\Microsoft.Net\Framework\v3.5\MSBuild.exe
+C:\Windows\Microsoft.Net\Framework\
 ```
 
 A MSI is created of the python bindings.
 
-The resulting MSI file can be found in the current working directory but the executables are currently left in the msvscpp\Release sub directories of the individual libraries.
-
-## Build target: vs2010
-The vs2010 build target can be used to build 32-bit and 64-bit Windows Vista (WINVER 0x0600) binaries. For this the build script uses Visual Studio 2010 and MSBuild.exe, which is part of .Net v4.0.30319.5.
-
-If you are running Visual Studio 2010 express make sure to also have Windows SDK 7.1 (for 64-bit support) installed and working.
-
-For a 32-bit build using Visual Studio 2010 run the build script from the Visual Studio Command Prompt.
-
-For a 64-bit build using Visual Studio 2010 run the build script from the Windows SDK 7.1 Command Prompt.
-
-To run:
-```
-C:\Python27\python.exe scripts\build.py vs2010
-```
-
-The script looks for MSBuild in:
-```
-C:\Windows\Microsoft.Net\Framework\v4.0.30319\MSBuild.exe
-```
-
-A MSI is created of the python bindings.
-
-The resulting MSI file can be found in the current working directory but the executables are currently left in the msvscpp\Release sub directories of the individual libraries.
-
-### Microsoft Visual Studio 2010 express and 64-bit compilation
-Microsoft Visual Studio 2010 express does not offer 64-bit compilation by default. For this you'll need to install the Windows SDK and make Visual Studio use the 64-bit MSC compiler that is included in the SDK.
-
-Some relevant links:
-* http://msdn.microsoft.com/en-us/library/vstudio/9yb4317s(v=vs.100).aspx
-* http://support.microsoft.com/kb/2519277
-
-## Build target: vs2012
-The vs2012 build target can be used to build 32-bit and 64-bit Windows Vista (WINVER 0x0600) binaries. For this the build script uses Visual Studio 2012 and MSBuild.exe, which is part of .Net v4.0.30319.5.
-
-For a 32-bit build using Visual Studio 2012 run the build script from the Visual Studio x86 Native Tools Command Prompt.
-
-For a 64-bit build using Visual Studio 2012 run the build script from the Visual Studio x64 Cross Tools Command Prompt.
-
-To run:
-```
-C:\Python27\python.exe scipts\build.py vs2012
-```
-
-The script looks for MSBuild in:
-```
-C:\Windows\Microsoft.Net\Framework\v4.0.30319\MSBuild.exe
-```
-
-A MSI is created of the python bindings.
-
-The resulting MSI file can be found in the current working directory but the executables are currently left in the msvscpp\Release sub directories of the individual libraries.
-
-## Build target: vs2013
-**TODO experimental**
+The resulting MSI file can be found in the current working directory.
