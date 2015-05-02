@@ -18,7 +18,7 @@ The download build target can be used to download the latest versions and remove
 
 To run:
 ```
-PYTHONPATH=. python scripts/build.py download
+PYTHONPATH=. python tools/build.py download
 ```
 
 The resulting packages can be found in the current working directory.
@@ -36,7 +36,7 @@ sudo apt-get install build-essential autoconf automake autopoint libtool gettext
 
 To run:
 ```
-PYTHONPATH=. python scripts/build.py dpkg
+PYTHONPATH=. python tools/build.py dpkg
 ```
 
 To customize your dpkg build the following scripts can be used:
@@ -52,7 +52,7 @@ The dpkg-source build target can be used to build source deb files. For this the
 
 To run:
 ```
-PYTHONPATH=. python scripts/build.py dpkg-source
+PYTHONPATH=. python tools/build.py dpkg-source
 ```
 
 The dpkg-source build targed is similar to the dpkg build target and therefore the `prep-dpkg.sh` and `post-dpkg.sh` scripts can be used to prepare the dpkg packaging files and upload it to a PPA e.g.
@@ -97,7 +97,7 @@ The msi build target can be used to build 32-bit and 64-bit Windows binaries. Fo
 To run:
 ```
 set PYTHONPATH=.
-C:\Python27\python.exe scripts/build.py msi
+C:\Python27\python.exe tools\build.py msi
 ```
 
 The script looks for MSBuild.exe in:
@@ -114,7 +114,7 @@ The pkg build target can be used to build Mac OS X package files. For this the b
 
 To run:
 ```
-PYTHONPATH=. python scripts/build.py pkg
+PYTHONPATH=. python tools/build.py pkg
 ```
 
 The resulting packages can be found in the current working directory.
@@ -126,7 +126,7 @@ Make sure that build dependencies are installed on your build system at the mome
 
 To run:
 ```
-PYTHONPATH=. python scripts/build.py rpm
+PYTHONPATH=. python tools/build.py rpm
 ```
 
 The resulting packages can be found in the current working directory.
