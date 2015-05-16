@@ -55,9 +55,9 @@ To run:
 PYTHONPATH=. python tools/build.py dpkg-source
 ```
 
-The dpkg-source build targed is similar to the dpkg build target and therefore the `prep-dpkg.sh` and `post-dpkg.sh` scripts can be used to prepare the dpkg packaging files and upload it to a PPA e.g.
+The dpkg-source build targed is similar to the dpkg build target and therefore the `prep-dpkg-source.sh` and `post-dpkg-source.sh` scripts can be used to prepare the dpkg packaging files and upload it to a PPA e.g.
 
-prep-dpkg.sh
+prep-dpkg-source.sh
 ```
 export NAME="Joachim Metz";
 export EMAIL="joachim.metz@gmail.com";
@@ -71,7 +71,7 @@ ARCHITECTURE=$5;
 dch -v ${VERSION}-1${VERSION_SUFFIX}~${DISTRIBUTION} --distribution ${DISTRIBUTION} --urgency low "Modifications for PPA release."
 ```
 
-post-dpkg.sh
+post-dpkg-source.sh
 ```
 PROJECT=$1;
 VERSION=$2;
