@@ -119,6 +119,8 @@ PYTHONPATH=. python tools/build.py pkg
 
 The resulting packages can be found in the current working directory.
 
+n.b. the current version does not include all of the dependencies. Some of the dependencies need to be compiled manually.
+
 ## Build target: rpm
 The rpm build target can be used to build rpm files. For this the build script uses "rpmbuild". 
 
