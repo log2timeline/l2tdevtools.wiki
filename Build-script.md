@@ -45,7 +45,7 @@ To customize your dpkg build the following scripts can be used:
 
 The build script expects these scripts to be located in the build directory.
 
-The resulting packages can be found in the `./build` sub directory or the location specified by `--build-directory`.
+The resulting deb (and related) files can be found in the `./build` sub directory or the location specified by `--build-directory`.
 
 ## Build target: dpkg-source
 The dpkg-source build target can be used to build source deb files. For this the build script uses "debuild" and relies on "debhelper".
@@ -100,6 +100,11 @@ The script looks for MSBuild.exe in:
 C:\Windows\Microsoft.Net\Framework\
 ```
 
+The script looks for GnuWin patch.exe in:
+```
+C:\GnuWin\bin\
+```
+
 The resulting MSI files can be found in the `.\build` sub directory or the location specified by `--build-directory`.
 
 ## Build target: pkg
@@ -110,7 +115,7 @@ To run:
 PYTHONPATH=. python tools/build.py pkg
 ```
 
-The resulting packages can be found in the build directory.
+The resulting dmg files (that contain the pkg directory) can be found in the build directory.
 
 Note that the current version of the build script does not support building all of the dependencies. Some dependencies still need to be build manually.
 
@@ -124,4 +129,4 @@ To run:
 PYTHONPATH=. python tools/build.py rpm
 ```
 
-The resulting packages can be found in the `./build` sub directory or the location specified by `--build-directory`.
+The resulting rpm files can be found in the `./build` sub directory or the location specified by `--build-directory`.
