@@ -1,5 +1,5 @@
 # Introduction
-build is a Python script to ease keeping builds of plaso and dfVFS dependencies up to date (or in build).
+build is a Python script to ease builds of plaso and dfVFS dependencies.
 
 # Getting the script
 ```
