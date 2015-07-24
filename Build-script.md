@@ -87,7 +87,7 @@ dput ppa:gift/testing ../${PROJECT}_${VERSION}-1${VERSION_SUFFIX}~${DISTRIBUTION
 The dpkg-source option will build source dpkg packages for multiple distributions by default: precise, trusty, utopic, vivid, wily. At the moment this is hard coded in the build script.
 
 ## Build target: msi
-The msi build target can be used to build 32-bit and 64-bit Windows binaries. For this the build script uses Visual Studio and MSBuild.exe, which is part of .Net.
+The msi build target can be used to build 32-bit and 64-bit Windows binaries. For this the build script uses Visual Studio, MSBuild.exe, which is part of .Net, and GnuWin patch.exe, which is can be found [here](https://sourceforge.net/projects/gnuwin32/files/patch/).
 
 To run:
 ```
