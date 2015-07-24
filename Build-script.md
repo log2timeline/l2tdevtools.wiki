@@ -86,11 +86,6 @@ dput ppa:gift/testing ../${PROJECT}_${VERSION}-1${VERSION_SUFFIX}~${DISTRIBUTION
 
 The dpkg-source option will build source dpkg packages for multiple distributions by default: trusty, precise. At the moment this is hard coded in the build script.
 
-## Build target: git
-The git build target can be used to build the source from git repositories.
-
-**Note that this feature is still work in progress.**
-
 ## Build target: msi
 The msi build target can be used to build 32-bit and 64-bit Windows binaries. For this the build script uses Visual Studio and MSBuild.exe, which is part of .Net.
 
