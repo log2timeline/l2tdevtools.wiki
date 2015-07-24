@@ -21,7 +21,7 @@ To run:
 PYTHONPATH=. python tools/build.py download
 ```
 
-The resulting packages can be found in the current working directory.
+The resulting packages can be found in the `./build` sub directory or the location specified by `--build-directory`.
 
 To customize your dpkg build the following scripts can be used:
 * post-download.sh; to run after the download step.
@@ -43,9 +43,9 @@ To customize your dpkg build the following scripts can be used:
 * prep-dpkg.sh; to run to prepare the dpkg building step, e.g. changing the changelog
 * post-dpkg.sh; to run after the dpkg building step, e.g. for signing packages.
 
-The build script expects these scripts to be located in the current working directory.
+The build script expects these scripts to be located in the build directory.
 
-The resulting packages can be found in the current working directory.
+The resulting packages can be found in the `./build` sub directory or the location specified by `--build-directory`.
 
 ## Build target: dpkg-source
 The dpkg-source build target can be used to build source deb files. For this the build script uses "debuild" and relies on "debhelper".
@@ -107,7 +107,7 @@ C:\Windows\Microsoft.Net\Framework\
 
 A MSI is created of the python bindings.
 
-The resulting MSI file can be found in the current working directory.
+The resulting MSI file can be found in the `.\build` sub directory or the location specified by `--build-directory`.
 
 ## Build target: pkg
 The pkg build target can be used to build Mac OS X package files. For this the build script uses "pkgbuild".
@@ -117,9 +117,9 @@ To run:
 PYTHONPATH=. python tools/build.py pkg
 ```
 
-The resulting packages can be found in the current working directory.
+The resulting packages can be found in the build directory.
 
-n.b. the current version does not include all of the dependencies. Some of the dependencies need to be compiled manually.
+Note that the current version of the build script does not support building all of the dependencies. Some dependencies still need to be build manually.
 
 ## Build target: rpm
 The rpm build target can be used to build rpm files. For this the build script uses "rpmbuild". 
@@ -131,4 +131,4 @@ To run:
 PYTHONPATH=. python tools/build.py rpm
 ```
 
-The resulting packages can be found in the current working directory.
+The resulting packages can be found in the `./build` sub directory or the location specified by `--build-directory`.
