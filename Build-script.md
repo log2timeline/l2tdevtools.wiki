@@ -100,9 +100,7 @@ The script looks for MSBuild.exe in:
 C:\Windows\Microsoft.Net\Framework\
 ```
 
-A MSI is created of the python bindings.
-
-The resulting MSI file can be found in the `.\build` sub directory or the location specified by `--build-directory`.
+The resulting MSI files can be found in the `.\build` sub directory or the location specified by `--build-directory`.
 
 ## Build target: pkg
 The pkg build target can be used to build Mac OS X package files. For this the build script uses "pkgbuild".
