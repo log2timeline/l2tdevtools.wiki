@@ -84,7 +84,7 @@ dput ppa:gift/testing ../${PROJECT}_${VERSION}-1${VERSION_SUFFIX}~${DISTRIBUTION
 
 **Note that the source package needs to be signed and therefore a GPG key needs to be set for "${NAME} <${EMAIL}>".**
 
-The dpkg-source option will build source dpkg packages for multiple distributions by default: trusty, precise. At the moment this is hard coded in the build script.
+The dpkg-source option will build source dpkg packages for multiple distributions by default: precise, trusty, utopic, vivid, wily. At the moment this is hard coded in the build script.
 
 ## Build target: msi
 The msi build target can be used to build 32-bit and 64-bit Windows binaries. For this the build script uses Visual Studio and MSBuild.exe, which is part of .Net.
