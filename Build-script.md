@@ -94,7 +94,7 @@ The dpkg-source option will build source dpkg packages for multiple distribution
 
 ## Build target: msi
 
-The msi build target can be used to build 32-bit and 64-bit Windows binaries. For this the build script uses Visual Studio, MSBuild.exe, which is part of .Net, and GnuWin patch.exe, which is can be found [here](https://sourceforge.net/projects/gnuwin32/files/patch/).
+The msi build target can be used to build 32-bit and 64-bit Windows binaries. For this the build script uses [Visual Studio](http://www.microsoft.com/en-us/download/details.aspx?id=44266), MSBuild.exe, which is part of .Net, and [GnuWin patch.exe](https://sourceforge.net/projects/gnuwin32/files/patch/).
 
 To run:
 ```
