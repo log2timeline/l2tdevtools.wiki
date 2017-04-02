@@ -129,7 +129,7 @@ Note that the current version of the build script does not support building all 
 
 ## Build target: rpm
 
-The rpm build target can be used to build rpm files. For this the build script uses "rpmbuild". 
+The rpm build target can be used to build binary rpm files. For this the build script uses "rpmbuild". 
 
 Make sure that build dependencies are installed on your build system at the moment the build script does not install these for you and the batch build will be interrupted.
 
@@ -139,3 +139,16 @@ PYTHONPATH=. python tools/build.py rpm
 ```
 
 The resulting rpm files can be found in the `./build` sub directory or the location specified by `--build-directory`.
+
+## Build target: srpm
+
+The srpm build target can be used to build source rpm files. For this the build script uses "rpmbuild". 
+
+Make sure that build dependencies are installed on your build system at the moment the build script does not install these for you and the batch build will be interrupted.
+
+To run:
+```
+PYTHONPATH=. python tools/build.py srpm
+```
+
+The resulting .src.rpm files can be found in the `./build` sub directory or the location specified by `--build-directory`.
