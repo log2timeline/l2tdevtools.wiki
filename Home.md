@@ -7,7 +7,6 @@ How to use:
 * [tools/review.py](https://github.com/log2timeline/l2tdevtools/wiki/Review-script)
 * [tools/update.py](https://github.com/log2timeline/l2tdevtools/wiki/Update-script)
 
-
 ### Project status
 
 [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com) | [Coveralls](https://coveralls.io/)
