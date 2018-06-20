@@ -74,7 +74,7 @@ VERSION_SUFFIX=$3;
 DISTRIBUTION=$4;
 ARCHITECTURE=$5;
 
-dch -v ${VERSION}-1${VERSION_SUFFIX}~${DISTRIBUTION} --distribution ${DISTRIBUTION} --urgency low "Modifications for PPA release."
+dch --preserve -v ${VERSION}-1${VERSION_SUFFIX}~${DISTRIBUTION} --distribution ${DISTRIBUTION} --urgency low "Modifications for PPA release."
 ```
 
 post-dpkg-source.sh
