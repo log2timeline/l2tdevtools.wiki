@@ -6,6 +6,7 @@ This is the home of log2timeline development tools (l2tdevtools).
 * [tools/manage.py](https://github.com/log2timeline/l2tdevtools/wiki/Manage-script)
 * [tools/review.py](https://github.com/log2timeline/l2tdevtools/wiki/Review-script)
 * [tools/update.py](https://github.com/log2timeline/l2tdevtools/wiki/Update-script)
+* [tools/develop.py](https://github.com/log2timeline/l2tdevtools/wiki/Develop-script)
 
 ### Project status
 
