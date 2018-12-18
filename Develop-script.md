@@ -1,5 +1,3 @@
-## Pending submission of  #422
-
 ## Getting started with Plaso development
 
 This guide assumes you have [Docker](https://docs.docker.com/install/) installed.
