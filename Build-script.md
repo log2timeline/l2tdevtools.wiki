@@ -127,6 +127,19 @@ The resulting dmg files (that contain the pkg directory) can be found in the bui
 
 Note that the current version of the build script does not support building all of the dependencies. Some dependencies still need to be build manually.
 
+## Build target: osc
+
+The osc build target can be used to build binary rpm files on [openSUSE Build Service](https://build.opensuse.org/). For this the build script uses the "osc" command line tool. 
+
+Make sure that build dependencies are installed on your build system at the moment the build script does not install these for you and the batch build will be interrupted.
+
+To run:
+```
+PYTHONPATH=. python tools/build.py osc
+```
+
+The resulting osc files can be found in the `../l2tbuilds` directory or the location specified by `--build-directory`.
+
 ## Build target: rpm
 
 The rpm build target can be used to build binary rpm files. For this the build script uses "rpmbuild". 
