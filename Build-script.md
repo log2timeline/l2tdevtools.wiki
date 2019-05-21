@@ -14,8 +14,6 @@ Before running build make sure to customize data/projects.ini to fit your needs.
 
 Make sure your build environment is set-up correct.
 
-**TODO add test/dry run parameter to the script for this?**
-
 ## Build target: download
 
 The download build target can be used to download the latest versions and remove older versions.
