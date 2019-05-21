@@ -25,7 +25,7 @@ To run:
 PYTHONPATH=. python tools/build.py download
 ```
 
-The resulting packages can be found in the `./build` sub directory or the location specified by `--build-directory`.
+The resulting packages can be found in the `../l2tbuilds` directory or the location specified by `--build-directory`.
 
 To customize your dpkg build the following scripts can be used:
 * post-download.sh; to run after the download step.
@@ -50,7 +50,7 @@ To customize your dpkg build the following scripts can be used:
 
 The build script expects these scripts to be located in the build directory.
 
-The resulting deb (and related) files can be found in the `./build` sub directory or the location specified by `--build-directory`.
+The resulting deb (and related) files can be found in the `../l2tbuilds` directory or the location specified by `--build-directory`.
 
 ## Build target: dpkg-source
 
@@ -112,7 +112,7 @@ The script looks for GnuWin patch.exe in:
 C:\GnuWin\bin\
 ```
 
-The resulting MSI files can be found in the `.\build` sub directory or the location specified by `--build-directory`.
+The resulting MSI files can be found in the `..\l2tbuilds` directory or the location specified by `--build-directory`.
 
 ## Build target: pkg
 
@@ -138,7 +138,7 @@ To run:
 PYTHONPATH=. python tools/build.py rpm
 ```
 
-The resulting rpm files can be found in the `./build` sub directory or the location specified by `--build-directory`.
+The resulting rpm files can be found in the `../l2tbuilds` directory or the location specified by `--build-directory`.
 
 ## Build target: srpm
 
@@ -151,4 +151,4 @@ To run:
 PYTHONPATH=. python tools/build.py srpm
 ```
 
-The resulting .src.rpm files can be found in the `./build` sub directory or the location specified by `--build-directory`.
+The resulting .src.rpm files can be found in the `../l2tbuilds` directory or the location specified by `--build-directory`.
