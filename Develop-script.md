@@ -4,6 +4,9 @@ This guide assumes you have [Docker](https://docs.docker.com/install/) installed
 
 The build scripts also require 2 python dependencies:
 
+* docker
+* GitPython
+
 `$ pip install docker GitPython`
 
 Then, set `PLASO_SRC` to the location of the cloned repository, and build your development image:
