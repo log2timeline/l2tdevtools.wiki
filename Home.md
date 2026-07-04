@@ -11,6 +11,6 @@ This is the home of log2timeline development tools (l2tdevtools).
 
 ### Project status
 
-Status | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/)
---- | --- | ---
-![test_tox](https://github.com/log2timeline/l2tdevtools/workflows/test_tox/badge.svg) | [![Build status](https://ci.appveyor.com/api/projects/status/u2cvhk7k45ojpfyn/branch/master?svg=true)](https://ci.appveyor.com/project/Log2timeline/l2tdevtools/branch/master) | [![codecov](https://codecov.io/gh/log2timeline/l2tdevtools/branch/master/graph/badge.svg)](https://codecov.io/gh/log2timeline/l2tdevtools)
+Status  | [Codecov](https://codecov.io/)
+--- | ---
+![test_tox](https://github.com/log2timeline/l2tdevtools/workflows/test_tox/badge.svg) | [![codecov](https://codecov.io/gh/log2timeline/l2tdevtools/branch/main/graph/badge.svg)](https://codecov.io/gh/log2timeline/l2tdevtools)
