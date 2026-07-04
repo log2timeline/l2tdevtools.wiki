@@ -1,8 +1,1 @@
-This page contains information relevant to l2tdevtools/l2tbinaries maintainers.
-
-## Checking the content of a pkg
-To check the content of a pkg on Mac OS X
-```
-pkgutil --expand name.pkg expanded_name_pkg
-cpio -ivt < expanded_name_pkg/Payload
-```
+This page has moved to [l2tdocs](https://github.com/log2timeline/l2tdocs/blob/main/process/Maintainers%20guide.md)
